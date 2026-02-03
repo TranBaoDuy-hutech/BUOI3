@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sách</title>
+</head>
+<body>
+
+<h2>Danh sách sách</h2>
+
+<table border="1">
+    <tr>
+        <th>ID bhh</th>
+        <th>Tiêu đề</th>
+        <th>Tác giả</th>
+    </tr>
+
+    <tr th:each="b : ${books}">
+        <td th:text="${b.id}"></td>
+        <td th:text="${b.title}"></td>
+        <td th:text="${b.author}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
